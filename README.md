@@ -12,6 +12,9 @@
 
 ---
 
+## video link :- https://drive.google.com/file/d/15LX5SK-640DR7LOFARjq0aqawzn50H4c/view?usp=share_link
+
+
 ## 📌 Project Overview
 
 The **HDFC Banking Analytics Dashboard** is an interactive business intelligence project developed using **Microsoft Power BI**. It presents banking performance information through KPI cards, charts, tables, maps, and interactive filters.
